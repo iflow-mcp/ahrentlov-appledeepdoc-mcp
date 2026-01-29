@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "appledeepdocs-mcp"
+name = "iflow-mcp_ahrentlov-appledeepdoc-mcp"
 version = "0.1.0"
 description = "MCP server for accessing Apple's hidden Xcode documentation"
 readme = "README.md"
@@ -23,3 +23,6 @@ classifiers = [
 dependencies = [
     "fastmcp>=0.1.0",
 ]
+
+[project.scripts]
+appledeepdoc-mcp = "main:main"
